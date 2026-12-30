@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusConnect API
 
 This repository contains a Flask API backed by Supabase. There is no frontend in
@@ -57,3 +58,6 @@ Registration checks for duplicates and capacity before inserting. Concurrent
 requests can race these checks, so enforce a unique `(user_id, event_id)`
 constraint in Supabase; use a database transaction/RPC if capacity must be
 strictly enforced under concurrent registrations.
+=======
+# campusconnect
+>>>>>>> 74da227a71a73188cc5b4fc42434272966287ec5
