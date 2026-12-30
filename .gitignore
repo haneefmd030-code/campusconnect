@@ -1,0 +1,25 @@
+# Environment configuration and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments and generated files
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local editor/agent state and scratch files
+.agents/
+.claude/
+data/skills/
+skills-lock.json
+**/skills-lock.json
+Untitled-1.py
+campusconnect.txt
